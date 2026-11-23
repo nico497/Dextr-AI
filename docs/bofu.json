@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "AI agents and automation for hotel front desk, guest service, and staffing operations",
   "you": "Dextr",
-  "generated": "2026-11-16T16:00:05+00:00",
+  "generated": "2026-11-23T18:22:24+00:00",
   "state_updated": "2026-10-20T02:38:45+00:00",
   "repo": "nico497/Dextr-AI"
  },
@@ -40,11 +40,12 @@
  "sites": [
   {
    "name": "Dextr",
-   "tracked": 45,
-   "considered": 40,
+   "tracked": 76,
+   "considered": 70,
    "own_pricing": null,
    "hubs": [
-    "https://www.dextr.ai/case-studies/"
+    "https://www.dextr.ai/case-studies/",
+    "https://www.dextr.ai/compare/"
    ]
   },
   {
@@ -58,8 +59,8 @@
   },
   {
    "name": "ALICE (Actabl)",
-   "tracked": 590,
-   "considered": 589,
+   "tracked": 595,
+   "considered": 594,
    "own_pricing": null,
    "hubs": []
   },
@@ -117,7 +118,7 @@
   "Mews"
  ],
  "excluded": {
-  "webinars, glossary, events and category pages": 279,
+  "webinars, glossary, events and category pages": 280,
   "templated pages": 239
  },
  "pages": [
@@ -176,6 +177,42 @@
    "path": "/case-studies/the-hendrix",
    "type": "case",
    "targets": []
+  },
+  {
+   "site": "Dextr",
+   "url": "https://www.dextr.ai/compare/dextr-ai-vs-akia/",
+   "path": "/compare/dextr-ai-vs-akia",
+   "type": "vs_you",
+   "targets": [
+    "Akia"
+   ]
+  },
+  {
+   "site": "Dextr",
+   "url": "https://www.dextr.ai/compare/dextr-ai-vs-alice/",
+   "path": "/compare/dextr-ai-vs-alice",
+   "type": "vs_you",
+   "targets": [
+    "ALICE (Actabl)"
+   ]
+  },
+  {
+   "site": "Dextr",
+   "url": "https://www.dextr.ai/compare/dextr-ai-vs-duve/",
+   "path": "/compare/dextr-ai-vs-duve",
+   "type": "vs_you",
+   "targets": [
+    "Duve"
+   ]
+  },
+  {
+   "site": "Dextr",
+   "url": "https://www.dextr.ai/compare/dextr-ai-vs-quore/",
+   "path": "/compare/dextr-ai-vs-quore",
+   "type": "vs_you",
+   "targets": [
+    "Quore"
+   ]
   },
   {
    "site": "Canary Technologies",

@@ -239,6 +239,54 @@
      "pages": 365
     }
    }
+  },
+  {
+   "week": "2026-W48",
+   "date": "2026-11-23T18:20:23+00:00",
+   "sites": {
+    "Dextr": {
+     "new": 31,
+     "updated": 4,
+     "removed": 0,
+     "pages": 76
+    },
+    "Canary Technologies": {
+     "new": 0,
+     "updated": 20,
+     "removed": 0,
+     "pages": 285
+    },
+    "ALICE (Actabl)": {
+     "new": 4,
+     "updated": 9,
+     "removed": 0,
+     "pages": 595
+    },
+    "Volara": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "Akia": {
+     "new": 0,
+     "updated": 33,
+     "removed": 1,
+     "pages": 376
+    },
+    "Duve": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 251
+    },
+    "Operto": {
+     "new": 0,
+     "updated": 2,
+     "removed": 4,
+     "pages": 361
+    }
+   }
   }
  ]
 }
