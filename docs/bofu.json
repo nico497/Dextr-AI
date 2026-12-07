@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "AI agents and automation for hotel front desk, guest service, and staffing operations",
   "you": "Dextr",
-  "generated": "2026-11-30T19:26:19+00:00",
+  "generated": "2026-12-07T19:50:24+00:00",
   "state_updated": "2026-10-20T02:38:45+00:00",
   "repo": "nico497/Dextr-AI"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "Dextr",
-   "tracked": 107,
-   "considered": 101,
+   "tracked": 112,
+   "considered": 106,
    "own_pricing": null,
    "hubs": [
     "https://www.dextr.ai/case-studies/",
@@ -60,8 +60,8 @@
   },
   {
    "name": "ALICE (Actabl)",
-   "tracked": 596,
-   "considered": 595,
+   "tracked": 598,
+   "considered": 597,
    "own_pricing": null,
    "hubs": []
   },
@@ -74,8 +74,8 @@
   },
   {
    "name": "Akia",
-   "tracked": 377,
-   "considered": 206,
+   "tracked": 380,
+   "considered": 209,
    "own_pricing": "https://www.akia.com/pricing",
    "hubs": [
     "https://www.akia.com/case-studies"
@@ -92,8 +92,8 @@
   },
   {
    "name": "Operto",
-   "tracked": 403,
-   "considered": 402,
+   "tracked": 404,
+   "considered": 403,
    "own_pricing": "https://operto.com/pricing/",
    "hubs": [
     "https://operto.com/case-studies/"
