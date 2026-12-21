@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "AI agents and automation for hotel front desk, guest service, and staffing operations",
   "you": "Dextr",
-  "generated": "2026-12-15T02:01:22+00:00",
+  "generated": "2026-12-21T15:42:00+00:00",
   "state_updated": "2026-10-20T02:38:45+00:00",
   "repo": "nico497/Dextr-AI"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "Dextr",
-   "tracked": 119,
-   "considered": 113,
+   "tracked": 123,
+   "considered": 117,
    "own_pricing": null,
    "hubs": [
     "https://www.dextr.ai/case-studies/",
@@ -51,8 +51,8 @@
   },
   {
    "name": "Canary Technologies",
-   "tracked": 524,
-   "considered": 186,
+   "tracked": 531,
+   "considered": 189,
    "own_pricing": "https://www.canarytechnologies.com/pricing",
    "hubs": [
     "https://www.canarytechnologies.com/customers"
@@ -60,8 +60,8 @@
   },
   {
    "name": "ALICE (Actabl)",
-   "tracked": 602,
-   "considered": 601,
+   "tracked": 603,
+   "considered": 602,
    "own_pricing": null,
    "hubs": []
   },
@@ -74,8 +74,8 @@
   },
   {
    "name": "Akia",
-   "tracked": 381,
-   "considered": 210,
+   "tracked": 385,
+   "considered": 214,
    "own_pricing": "https://www.akia.com/pricing",
    "hubs": [
     "https://www.akia.com/case-studies"
@@ -92,8 +92,8 @@
   },
   {
    "name": "Operto",
-   "tracked": 410,
-   "considered": 409,
+   "tracked": 411,
+   "considered": 410,
    "own_pricing": "https://operto.com/pricing/",
    "hubs": [
     "https://operto.com/case-studies/"
@@ -119,8 +119,8 @@
   "Mews"
  ],
  "excluded": {
-  "webinars, glossary, events and category pages": 280,
-  "templated pages": 239
+  "webinars, glossary, events and category pages": 183,
+  "templated pages": 340
  },
  "pages": [
   {
@@ -532,6 +532,13 @@
   },
   {
    "site": "Canary Technologies",
+   "url": "https://www.canarytechnologies.com/customers/jk-place",
+   "path": "/customers/jk-place",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Canary Technologies",
    "url": "https://www.canarytechnologies.com/customers/lark-hotels",
    "path": "/customers/lark-hotels",
    "type": "case",
@@ -637,6 +644,13 @@
   },
   {
    "site": "Canary Technologies",
+   "url": "https://www.canarytechnologies.com/customers/royal-garden-kowloon-east",
+   "path": "/customers/royal-garden-kowloon-east",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Canary Technologies",
    "url": "https://www.canarytechnologies.com/customers/the-commonwealth",
    "path": "/customers/the-commonwealth",
    "type": "case",
@@ -723,6 +737,13 @@
    "site": "ALICE (Actabl)",
    "url": "https://actabl.com/resources/avion-hospitality-hotel-data-ai-case-study/",
    "path": "/resources/avion-hospitality-hotel-data-ai-case-study",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "ALICE (Actabl)",
+   "url": "https://actabl.com/resources/avion-hospitality-hotel-performance-reporting-case-study/",
+   "path": "/resources/avion-hospitality-hotel-performance-reporting-case-study",
    "type": "case",
    "targets": []
   },
