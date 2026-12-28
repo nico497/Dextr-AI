@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "AI agents and automation for hotel front desk, guest service, and staffing operations",
   "you": "Dextr",
-  "generated": "2026-12-21T15:42:00+00:00",
+  "generated": "2026-12-28T16:53:40+00:00",
   "state_updated": "2026-10-20T02:38:45+00:00",
   "repo": "nico497/Dextr-AI"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "Dextr",
-   "tracked": 123,
-   "considered": 117,
+   "tracked": 126,
+   "considered": 120,
    "own_pricing": null,
    "hubs": [
     "https://www.dextr.ai/case-studies/",

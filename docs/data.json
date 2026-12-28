@@ -2,7 +2,7 @@
  "meta": {
   "title": "Competitor Radar",
   "niche": "AI agents and automation for hotel front desk, guest service, and staffing operations",
-  "updated": "2026-12-21T15:37:46+00:00",
+  "updated": "2026-12-28T16:51:01+00:00",
   "window_days": 30,
   "repo": "nico497/Dextr-AI",
   "first_run": false,
@@ -10,11 +10,11 @@
    "classify: Anthropic API 401: invalid x-api-key",
    "analysis: Anthropic API 401: invalid x-api-key"
   ],
-  "pending": 86,
+  "pending": 89,
   "analysis_stale": true,
   "per_run": 200,
   "tracking_since": "2026-10-20T02:38:45+00:00",
-  "tracking_days": 62
+  "tracking_days": 69
  },
  "types": [
   [
@@ -122,49 +122,49 @@
    "name": "Dextr",
    "site": "https://dextr.ai",
    "you": true,
-   "n": 89,
-   "site_pages": 122,
-   "n_prev": 37,
-   "refreshed": 18,
+   "n": 73,
+   "site_pages": 125,
+   "n_prev": 69,
+   "refreshed": 28,
    "mix": {
     "compare": 3,
-    "howto": 1,
+    "howto": 2,
     "list": 0,
     "research": 0,
     "case": 0,
-    "opinion": 1,
+    "opinion": 0,
     "news": 1,
-    "landing": 7
+    "landing": 10
    },
    "stages": {
-    "learning": 2,
+    "learning": 4,
     "comparing": 1,
-    "buying": 10,
+    "buying": 11,
     "customers": 0
    },
    "topics": [
+    "ai agents for short-term rental operations",
     "ai agents for golf course operations",
     "ai agents for campground management",
     "ai agents for rv park management",
-    "ai agents glamping property management",
-    "ai operations for hotel back office"
+    "ai agents glamping property management"
    ],
-   "unclassified": 78,
+   "unclassified": 59,
    "removed": 1,
    "removed_titles": [
     "Dextr AI for Theme Parks | AI-Powered Park Operations"
    ],
-   "new": 72,
-   "updated": 17,
+   "new": 45,
+   "updated": 28,
    "bulk": [],
    "programmatic": [],
    "ok": true,
    "error": null,
    "method": "sitemap",
    "url": "https://www.dextr.ai/sitemap.xml",
-   "pages": 122,
+   "pages": 125,
    "undated": 0,
-   "new_urls": 4,
+   "new_urls": 3,
    "play": "AI agents across hotels, campgrounds, RV parks and rentals, plus new comparison pages naming rivals",
    "aimed": "Hotel and outdoor-hospitality buyers"
   },
@@ -173,7 +173,7 @@
    "site": "https://www.canarytechnologies.com",
    "you": false,
    "n": 49,
-   "site_pages": 531,
+   "site_pages": 527,
    "n_prev": 121,
    "refreshed": 47,
    "mix": {
@@ -193,15 +193,20 @@
     "customers": 2
    },
    "topics": [
-    "hotel automation customer success stories",
     "ai voice assistant hotels",
     "ai guest messaging automation",
     "hotel technology guides and resources",
-    "hotel management software for guest services"
+    "hotel management software for guest services",
+    "hotel front desk software solutions"
    ],
    "unclassified": 27,
-   "removed": 0,
-   "removed_titles": [],
+   "removed": 4,
+   "removed_titles": [
+    "Best practices for guest service",
+    "Preferred hotels resorts property",
+    "Jeff thoman",
+    "Wat ist kontaktloser check in"
+   ],
    "new": 3,
    "updated": 46,
    "bulk": [],
@@ -223,7 +228,7 @@
    "url": "https://www.canarytechnologies.com/sitemap.xml",
    "pages": 527,
    "undated": 0,
-   "new_urls": 7,
+   "new_urls": 0,
    "play": "Huge product-page library covering check-in, payments, upsells and AI agents, mostly refreshed in the last 30 days",
    "aimed": "Hotel operators ready to buy"
   },
@@ -231,24 +236,24 @@
    "name": "ALICE (Actabl)",
    "site": "https://www.actabl.com",
    "you": false,
-   "n": 43,
+   "n": 38,
    "site_pages": 603,
-   "n_prev": 10,
-   "refreshed": 32,
+   "n_prev": 9,
+   "refreshed": 30,
    "mix": {
     "compare": 0,
     "howto": 10,
     "list": 0,
-    "research": 6,
+    "research": 7,
     "case": 6,
     "opinion": 0,
-    "news": 3,
+    "news": 2,
     "landing": 4
    },
    "stages": {
-    "learning": 14,
+    "learning": 16,
     "comparing": 2,
-    "buying": 11,
+    "buying": 9,
     "customers": 2
    },
    "topics": [
@@ -258,11 +263,11 @@
     "hotel labor productivity hpor scheduling",
     "connected hotel operations benefits"
    ],
-   "unclassified": 14,
+   "unclassified": 9,
    "removed": 0,
    "removed_titles": [],
-   "new": 12,
-   "updated": 31,
+   "new": 8,
+   "updated": 30,
    "bulk": [],
    "programmatic": [],
    "ok": true,
@@ -271,7 +276,7 @@
    "url": "https://actabl.com/sitemap_index.xml",
    "pages": 603,
    "undated": 0,
-   "new_urls": 1,
+   "new_urls": 0,
    "play": "Connected-hotel story built on labor and profit research, case studies and AI insights",
    "aimed": "Hotel owners, CFOs and finance leaders"
   },
@@ -318,42 +323,41 @@
    "name": "Akia",
    "site": "https://akia.com",
    "you": false,
-   "n": 99,
+   "n": 97,
    "site_pages": 382,
-   "n_prev": 15,
-   "refreshed": 92,
+   "n_prev": 12,
+   "refreshed": 90,
    "mix": {
     "compare": 2,
-    "howto": 29,
+    "howto": 32,
     "list": 1,
     "research": 7,
-    "case": 32,
+    "case": 27,
     "opinion": 2,
-    "news": 6,
+    "news": 7,
     "landing": 5
    },
    "stages": {
-    "learning": 28,
+    "learning": 31,
     "comparing": 14,
-    "buying": 35,
-    "customers": 7
+    "buying": 30,
+    "customers": 8
    },
    "topics": [
-    "hotel guest communication automation",
     "ai agent for hospitality guest service",
     "ai receptionist for hotels",
     "akia blog resource hub",
-    "ai agents for hotel guest experience"
+    "ai agents for hotel guest experience",
+    "ai agent integrations marketplace hospitality"
    ],
-   "unclassified": 15,
-   "removed": 3,
+   "unclassified": 14,
+   "removed": 2,
    "removed_titles": [
-    "New Airbnb Rental Policy: How Akia Helps Your Property Stay Compliant",
     "How to use chatgpt to draft the perfect hotel welcome card",
     "The akia show "
    ],
    "new": 8,
-   "updated": 91,
+   "updated": 89,
    "bulk": [],
    "programmatic": [],
    "ok": true,
@@ -362,7 +366,7 @@
    "url": "https://www.akia.com/sitemap.xml",
    "pages": 382,
    "undated": 0,
-   "new_urls": 4,
+   "new_urls": 0,
    "play": "Large explainer library feeding an AI guest-messaging and voice agent, with heavy refreshes",
    "aimed": "Hotel and rental operators researching AI"
   },
@@ -409,10 +413,10 @@
    "name": "Operto",
    "site": "https://operto.com",
    "you": false,
-   "n": 31,
+   "n": 32,
    "site_pages": 371,
-   "n_prev": 31,
-   "refreshed": 20,
+   "n_prev": 33,
+   "refreshed": 21,
    "mix": {
     "compare": 0,
     "howto": 5,
@@ -436,18 +440,14 @@
     "ai agents hotel guest communication",
     "ai chatbots for hotel operations"
    ],
-   "unclassified": 18,
-   "removed": 6,
+   "unclassified": 19,
+   "removed": 2,
    "removed_titles": [
-    "Remote hotel management",
-    "Vacasa alternatives",
-    "Short term rental industry trends 2024",
-    "Airbnb security cameras",
     "How Predatory OTAs Impact Hotel Direct Bookings | Operto x CHLA Webinar - Operto",
     "Passengers"
    ],
    "new": 11,
-   "updated": 20,
+   "updated": 21,
    "bulk": [],
    "programmatic": [],
    "ok": true,
@@ -456,12 +456,54 @@
    "url": "https://operto.com/sitemap_index.xml",
    "pages": 371,
    "undated": 0,
-   "new_urls": 1,
+   "new_urls": 0,
    "play": "Case studies plus anti-OTA direct-booking campaign, alongside smart-lock and staff-scheduling products",
    "aimed": "Independent hotels and rental managers"
   }
  ],
  "pages": [
+  {
+   "site": "Dextr",
+   "url": "https://www.dextr.ai/blogs/ai-voice-agents-for-hotels/",
+   "title": "Top 10 AI Voice Agents for Hotels in 2026 | Dextr AI",
+   "date": "2026-12-28T16:51:01+00:00",
+   "kind": "updated",
+   "published": "2026-11-09T00:00:00+00:00",
+   "first_seen": "2026-11-16T15:56:59+00:00",
+   "type": "compare",
+   "stage": "buying",
+   "topic": "AI voice agents for hotels",
+   "search": "best AI voice agents hotels 2026",
+   "why": "Establishes Dextr as authority while directly comparing competitors on features, pricing, and suitability."
+  },
+  {
+   "site": "Dextr",
+   "url": "https://www.dextr.ai/blogs/canary-alternatives-for-hotels/",
+   "title": "6 Canary Technologies Alternatives for Hotels in 2026 | Dextr AI",
+   "date": "2026-12-28T16:51:01+00:00",
+   "kind": "updated",
+   "published": "2026-11-12T00:00:00+00:00",
+   "first_seen": "2026-11-16T15:56:59+00:00",
+   "type": "compare",
+   "stage": "buying",
+   "topic": "Canary Technologies alternatives for hotels",
+   "search": "Canary Technologies alternatives hotels",
+   "why": "Captures hotel operators evaluating Canary by comparing directly to competitors."
+  },
+  {
+   "site": "Dextr",
+   "url": "https://www.dextr.ai/blogs/what-is-dextr-ai/",
+   "title": "What Is Dextr AI? AI Agents for Hotels and Hospitality",
+   "date": "2026-12-28T16:51:01+00:00",
+   "kind": "updated",
+   "published": "2026-11-13T00:00:00+00:00",
+   "first_seen": "2026-11-16T15:56:59+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "AI agents for hotel operations",
+   "search": "what is dextr AI for hotels",
+   "why": "Educates early-stage prospects about their AI agent platform and capabilities."
+  },
   {
    "site": "Canary Technologies",
    "url": "https://www.canarytechnologies.com/customers/holiday-inn-express-suites-at-orlandos-seaworld",
@@ -475,48 +517,6 @@
    "topic": "AI hotel guest messaging automation",
    "search": "AI guest messaging for hotels",
    "why": "Demonstrates ROI and guest satisfaction gains to persuade hotel operators to adopt Canary."
-  },
-  {
-   "site": "Operto",
-   "url": "https://operto.com/blog/the-direct-booking-problem-most-hotels-dont-realize-they-have/",
-   "title": "How Guests End Up Booking Through Predatory OTAs - Operto",
-   "date": "2026-12-21T15:37:46+00:00",
-   "kind": "updated",
-   "published": "2026-06-23T20:33:35+00:00",
-   "first_seen": "2026-10-20T02:38:45+00:00",
-   "type": "opinion",
-   "stage": "learning",
-   "topic": "Predatory OTAs direct booking risk",
-   "search": "predatory OTA brand hijacking hotels",
-   "why": "Educates hotels about OTA threats to establish expertise and concern before pitching their solution."
-  },
-  {
-   "site": "ALICE (Actabl)",
-   "url": "https://actabl.com/blog/hotel-ancillary-revenue-parking/",
-   "title": "Hotel Ancillary Revenue: The Opportunity in Parking | Actabl",
-   "date": "2026-12-21T15:37:46+00:00",
-   "kind": "updated",
-   "published": "2026-10-27T16:56:28+00:00",
-   "first_seen": "2026-11-02T16:06:50+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Hotel ancillary revenue parking monetization",
-   "search": "how to monetize hotel parking revenue",
-   "why": "Educates hotel operators on parking as untapped revenue stream and margin opportunity."
-  },
-  {
-   "site": "ALICE (Actabl)",
-   "url": "https://actabl.com/resources/stepstone-hospitality-data-labor-management/",
-   "title": "How StepStone Hospitality Utilizes Labor Intelligence | Actabl",
-   "date": "2026-12-21T15:37:46+00:00",
-   "kind": "updated",
-   "published": "2026-10-27T21:36:05+00:00",
-   "first_seen": "2026-11-02T16:06:50+00:00",
-   "type": "case",
-   "stage": "buying",
-   "topic": "Labor management automation in hospitality",
-   "search": "hotel labor management software case study",
-   "why": "Proves ROI through real customer results to convince prospects to switch from manual processes."
   },
   {
    "site": "Canary Technologies",
@@ -562,20 +562,6 @@
   },
   {
    "site": "Dextr",
-   "url": "https://www.dextr.ai/blogs/ai-voice-agents-for-hotels/",
-   "title": "Top 10 AI Voice Agents for Hotels in 2026 | Dextr AI",
-   "date": "2026-12-21T15:37:46+00:00",
-   "kind": "updated",
-   "published": "2026-11-09T00:00:00+00:00",
-   "first_seen": "2026-11-16T15:56:59+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "AI voice agents for hotels",
-   "search": "best AI voice agents hotels 2026",
-   "why": "Establishes Dextr as authority while directly comparing competitors on features, pricing, and suitability."
-  },
-  {
-   "site": "Dextr",
    "url": "https://www.dextr.ai/blogs/ai-for-hotels/",
    "title": "AI for Hotels: 7 Ways to Improve Guest Experience | Dextr AI",
    "date": "2026-12-21T15:37:46+00:00",
@@ -587,34 +573,6 @@
    "topic": "AI for hotels guest experience",
    "search": "AI for hotels improve guest experience",
    "why": "Educates hotel operators on AI benefits and implementation best practices for their operations."
-  },
-  {
-   "site": "ALICE (Actabl)",
-   "url": "https://actabl.com/resources/avion-hospitality-hotel-data-ai-case-study/",
-   "title": "How Avion Hospitality Built the Data Foundation for Hotel AI",
-   "date": "2026-12-15T01:58:45+00:00",
-   "kind": "updated",
-   "published": "2026-10-23T17:56:45+00:00",
-   "first_seen": "2026-10-26T13:12:07+00:00",
-   "type": "case",
-   "stage": "buying",
-   "topic": "Hotel AI data foundation integration",
-   "search": "hotel data integration AI automation",
-   "why": "Demonstrates real results to hospitality buyers evaluating AI and data solutions."
-  },
-  {
-   "site": "ALICE (Actabl)",
-   "url": "https://actabl.com/blog/why-your-capex-budget-keeps-getting-blown-up/",
-   "title": "Why Your Hotel CapEx Budget Keeps Getting Blown Up | Actabl",
-   "date": "2026-12-15T01:58:45+00:00",
-   "kind": "updated",
-   "published": "2026-10-28T11:43:00+00:00",
-   "first_seen": "2026-11-02T16:06:50+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Hotel CapEx budget planning and asset management",
-   "search": "how to reduce hotel capital expenditure costs",
-   "why": "Educates hotel operators on root causes of budget overruns and introduces Transcendent solution."
   },
   {
    "site": "Canary Technologies",
@@ -629,20 +587,6 @@
    "topic": "AI guest engagement hotel revenue",
    "search": "AI guest engagement hotels revenue impact",
    "why": "Demonstrates ROI of their AI solution with data from millions of interactions."
-  },
-  {
-   "site": "Dextr",
-   "url": "https://www.dextr.ai/blogs/canary-alternatives-for-hotels/",
-   "title": "6 Canary Technologies Alternatives for Hotels in 2026 | Dextr AI",
-   "date": "2026-12-15T01:58:45+00:00",
-   "kind": "updated",
-   "published": "2026-11-12T00:00:00+00:00",
-   "first_seen": "2026-11-16T15:56:59+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Canary Technologies alternatives for hotels",
-   "search": "Canary Technologies alternatives hotels",
-   "why": "Captures hotel operators evaluating Canary by comparing directly to competitors."
   },
   {
    "site": "ALICE (Actabl)",
@@ -687,34 +631,6 @@
    "why": "Demonstrates data advantage in guest feedback analysis to persuade hotel operators."
   },
   {
-   "site": "Akia",
-   "url": "https://www.akia.com/blog/airbnb-house-rules",
-   "title": "Airbnb House Rules 2026: What Hosts Can Still Ask Guests",
-   "date": "2026-12-07T19:48:00+00:00",
-   "kind": "updated",
-   "published": "2026-10-22T16:41:00+00:00",
-   "first_seen": "2026-10-26T13:12:07+00:00",
-   "type": "howto",
-   "stage": "comparing",
-   "topic": "Airbnb house rules policy compliance",
-   "search": "Airbnb new house rules 2026",
-   "why": "Helps hosts navigate Airbnb policy changes and maintain compliant listings with templates."
-  },
-  {
-   "site": "Akia",
-   "url": "https://www.akia.com/blog/vacation-rental-seo-reviews",
-   "title": "Vacation Rental SEO: How Reviews Get You Recommended by AI",
-   "date": "2026-12-07T19:48:00+00:00",
-   "kind": "updated",
-   "published": "2026-10-28T19:36:00+00:00",
-   "first_seen": "2026-11-02T16:06:50+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Vacation rental SEO reviews AI",
-   "search": "vacation rental SEO reviews AI",
-   "why": "Educates vacation rental managers on AI-driven SEO and review management strategies."
-  },
-  {
    "site": "Canary Technologies",
    "url": "https://www.canarytechnologies.com/customers/das-aunhamer-new",
    "title": "How Das Aunhamer Hit ROI in 3 Weeks With Canary",
@@ -755,34 +671,6 @@
    "topic": "Canary Visual Matrix partnership",
    "search": "Canary Visual Matrix partnership hotel automation",
    "why": "Announces partnership expansion to build credibility in hotel tech space."
-  },
-  {
-   "site": "Akia",
-   "url": "https://www.akia.com/blog/airbnb-rental-agreement-policy",
-   "title": "Airbnb Rental Agreement Rules: What Hosts Can Still Ask For",
-   "date": "2026-11-16T15:56:59+00:00",
-   "kind": "updated",
-   "published": "2026-10-21T22:01:00+00:00",
-   "first_seen": "2026-10-26T13:12:07+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Airbnb rental agreement policy compliance",
-   "search": "Airbnb host rental agreement policy requirements",
-   "why": "Educates Airbnb hosts on compliance while positioning Akia's integration as the solution."
-  },
-  {
-   "site": "Dextr",
-   "url": "https://www.dextr.ai/blogs/what-is-dextr-ai/",
-   "title": "What Is Dextr AI? AI Agents for Hotels and Hospitality",
-   "date": "2026-11-16T15:56:59+00:00",
-   "kind": "new",
-   "published": "2026-11-13T00:00:00+00:00",
-   "first_seen": "2026-11-16T15:56:59+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "AI agents for hotel operations",
-   "search": "what is dextr AI for hotels",
-   "why": "Educates early-stage prospects about their AI agent platform and capabilities."
   },
   {
    "site": "Akia",
@@ -1637,34 +1525,6 @@
    "topic": "Guest verification and fraud prevention",
    "search": "guest verification system for hotels",
    "why": "Converts property managers seeking to automate check-in and reduce fraud risk."
-  },
-  {
-   "site": "Akia",
-   "url": "https://www.akia.com/blog/google-reviews-are-becoming-more-important-than-tripadvisor-reviews",
-   "title": "Why Google Reviews Beat TripAdvisor (and AI Search)",
-   "date": "2026-10-28T19:45:43+00:00",
-   "kind": "updated",
-   "published": "2026-07-24T06:02:00+00:00",
-   "first_seen": "2026-10-20T02:38:45+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Google reviews and AI search impact",
-   "search": "how Google reviews affect AI search rankings",
-   "why": "Educates hoteliers on review importance for AI visibility, positioning Akia as solution."
-  },
-  {
-   "site": "Operto",
-   "url": "https://operto.com/scheduling-staff-management/",
-   "title": "Schedule & Staff Management Software | Operto Teams",
-   "date": "2026-10-27T17:39:52+00:00",
-   "kind": "updated",
-   "published": "2024-12-21T00:23:00+00:00",
-   "first_seen": "2026-10-20T02:38:45+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "staff scheduling and management software",
-   "search": "hotel staff scheduling software automation",
-   "why": "Drives demos from property managers seeking to automate scheduling and reduce labor costs."
   }
  ],
  "history": [
@@ -2144,6 +2004,54 @@
      "new": 6,
      "updated": 13,
      "removed": 2,
+     "pages": 371
+    }
+   }
+  },
+  {
+   "week": "2026-W53",
+   "date": "2026-12-28T16:51:01+00:00",
+   "sites": {
+    "Dextr": {
+     "new": 3,
+     "updated": 16,
+     "removed": 0,
+     "pages": 125
+    },
+    "Canary Technologies": {
+     "new": 0,
+     "updated": 1,
+     "removed": 2,
+     "pages": 189
+    },
+    "ALICE (Actabl)": {
+     "new": 0,
+     "updated": 4,
+     "removed": 0,
+     "pages": 603
+    },
+    "Volara": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "Akia": {
+     "new": 0,
+     "updated": 28,
+     "removed": 0,
+     "pages": 382
+    },
+    "Duve": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 251
+    },
+    "Operto": {
+     "new": 0,
+     "updated": 3,
+     "removed": 0,
      "pages": 371
     }
    }
